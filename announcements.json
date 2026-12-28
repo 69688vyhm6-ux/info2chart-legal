@@ -1,12 +1,5 @@
 {
   "announcements": [
-        {
-      "id": "2027-08-maintenance",
-      "date": "2027-08-01",
-      "isImportant": true,
-      "title": "新しいお知らせのタイトル",
-      "body": "本文をここに書きます。\n改行は \\n で入れます。"
-    },
     {
       "id": "2026-legal-revision",
       "date": "2027-01-01",
