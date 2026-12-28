@@ -22,5 +22,13 @@
         }
       ]
     }
+    {
+      "id": "2026-legal-revision",
+      "date": "2026-12-28",
+      "isImportant": true,
+      "notifyBelowVersion": "2.0.0",
+      "title": "（既存の項目はそのまま残す）",
+      "body": "（既存の本文）"
+    }
   ]
 }
