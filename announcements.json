@@ -1,0 +1,26 @@
+{
+  "announcements": [
+    {
+      "id": "2026-legal-revision",
+      "date": "2026-12-28",
+      "isImportant": true,
+      "showBelowVersion": "2.0.0",
+      "title": "利用規約・プライバシーポリシー改定のお知らせ",
+      "body": "Ver 2.0.0の公開に伴い、利用規約とプライバシーポリシーを改定し、特定商取引法に基づく表記を公開します。\n\n施行日：【2027年2月1日】\n\n主な変更点：\n・【アプリ内課金に関する条項の追加など】\n・【取得する情報や利用目的の変更など】\n\n詳しくは以下のページをご確認ください。",
+      "links": [
+        {
+          "title": "改定後の利用規約",
+          "url": "https://69688vyhm6-ux.github.io/info2chart-legal/terms_v2.html"
+        },
+        {
+          "title": "改定後のプライバシーポリシー",
+          "url": "https://69688vyhm6-ux.github.io/info2chart-legal/privacy_v2.html"
+        },
+        {
+          "title": "特定商取引法に基づく表記",
+          "url": "https://69688vyhm6-ux.github.io/info2chart-legal/tokushoho.html"
+        }
+      ]
+    }
+  ]
+}
